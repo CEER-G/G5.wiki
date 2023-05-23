@@ -43,9 +43,5 @@
 |data|Yes|No|No|Yes|
 |material|No|No|No|Yes|
 
-|_Subsystem 5_|subsystem1|subsystem2|subsystem4|subsystem5|
-|----------|----------|----------|----------|------|
-|spatial|Yes|No|No|No|
-|data|Yes|No|No|Yes|
-|material|No|Yes|No|Yes|
+
 
