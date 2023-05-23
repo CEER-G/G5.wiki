@@ -17,31 +17,31 @@
 <img width="700" alt="image" src="https://github.com/CEER-G/G5/assets/131331741/7ce5e7cf-a1dd-4e36-8ec3-d94b3e03415d">
 
 ## 3.4 Interaction between Sub-systems
-|_Subsystem 1_|subsystem2|subsystem3|subsystem4|subsystem5|
-|----------|----------|----------|----------|------|
-|spatial|No|No|No|No|
-|data|Yes|Yes|Yes|Yes|
-|material|No|No|Yes|No|
+|_Subsystem 1_|subsystem2|subsystem3|subsystem4|
+|----------|----------|----------|----------|
+|spatial|No|No|No|
+|data|Yes|Yes|Yes|Yes
+|material|No|No|Yes
 
-|_Subsystem 2_|subsystem1|subsystem3|subsystem4|subsystem5|
-|----------|----------|----------|----------|------|
-|spatial|No|No|No|No|
-|data|Yes|No|Yes|No|
-|material|No|No|No|No|
-
-
-|_Subsystem 3_|subsystem1|subsystem2|subsystem4|subsystem5|
-|----------|----------|----------|----------|------|
-|spatial|No|No|No|No|
-|data|yes|No|Yes|Yes|
-|material|No|No|No|No|
+|_Subsystem 2_|subsystem1|subsystem3|subsystem4|
+|----------|----------|----------|----------|
+|spatial|No|No|No|
+|data|Yes|No|Yes|
+|material|No|No|No|
 
 
-|_Subsystem 4_|subsystem1|subsystem2|subsystem4|subsystem5|
-|----------|----------|----------|----------|------|
-|spatial|No|No|No|No|
-|data|Yes|No|No|Yes|
-|material|No|No|No|Yes|
+|_Subsystem 3_|subsystem1|subsystem2|subsystem4
+|----------|----------|----------|----------|
+|spatial|No|No|No
+|data|yes|No|Yes|
+|material|No|No|No
+
+
+|_Subsystem 4_|subsystem1|subsystem2|subsystem3|
+|----------|----------|----------|----------|
+|spatial|No|No|No|
+|data|Yes|No|No
+|material|No|No|No|
 
 
 
