@@ -1,4 +1,4 @@
-## 2.7 CONCEPT SELECTION
+## 2.7 Concept Selection
                  table-3 Pugh chart
 |sl.no|Criteria|Rating|Concept 1|Concept 2|Concept 3|Concept 4|
 |-----|--------|-------|---------|---------|--------|----------|
