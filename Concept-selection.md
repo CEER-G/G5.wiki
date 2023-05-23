@@ -2,7 +2,8 @@
                  table-3 Pugh chart
 |sl.no|Criteria|Rating|Concept 1|Concept 2|Concept 3|Concept 4|
 |-----|--------|-------|---------|---------|--------|----------|
-|0|||![](https://github.com/CEER-G/G7/blob/main/Sketch_1683195110507.jpg)|![](https://github.com/CEER-G/G7/blob/main/Sketch_1683194675833.jpg)|![](https://github.com/CEER-G/G7/blob/main/Sketch_1683194901533.jpg)|![](https://github.com/CEER-G/G7/blob/main/Sketch_1683194489619.jpg)|
+|0|||
+<img width="700" alt="image" src="https://github.com/CEER-G/G5/assets/131331741/6cec3c9c-64f3-493a-8f1f-dc52986705ed">|<img width="700" alt="image" src="https://github.com/CEER-G/G5/assets/131331741/af6e0e16-6a9d-44cd-ae5a-3084610354d6">|<img width="700" alt="image" src="https://github.com/CEER-G/G5/assets/131331741/d6233d03-168d-47d7-a4ca-6afecd90ab4c">||
 |1|Aesthetics|7|-|datum|-|-|
 |2|Cost|6|-|datum|-|++|
 |3|Installation|6|+|datum|-|+|
