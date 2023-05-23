@@ -11,3 +11,7 @@
 |6|+Score|30|-|-|4|38|
 |7|-Score|-|9||-|26|4|
 |8|Total|-|21|0|-22|34|
+
+## Concept Selected
+
+<img width="700" alt="image" src="https://github.com/CEER-G/G5/assets/131331741/7ce5e7cf-a1dd-4e36-8ec3-d94b3e03415d">
